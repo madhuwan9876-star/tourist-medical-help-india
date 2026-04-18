@@ -1,0 +1,25 @@
+{
+  "overview": "A mobile-first, high-conversion website helping international and domestic tourists in India quickly find verified, English-speaking doctors, clinics, and hospitals — especially in urgent situations. Features a smart help form that connects directly to WhatsApp, a 300+ hospital directory filterable by city and language, and an emergency section with one-tap ambulance calling.",
+  "features": [
+    "Smart help form with WhatsApp pre-filled message integration",
+    "Floating WhatsApp button always visible for instant contact",
+    "Hospital directory with 300+ real major hospitals across all Indian cities",
+    "City and language filters for the hospital directory",
+    "Emergency section with Call Ambulance (108) one-tap button",
+    "Trust & Safety section highlighting NABH-accredited hospitals",
+    "Mobile-first responsive design with 44px touch targets"
+  ],
+  "category": "healthcare",
+  "tags": [
+    "medical",
+    "travel",
+    "india",
+    "healthcare",
+    "mobile-first",
+    "whatsapp",
+    "emergency",
+    "hospitals",
+    "tourist"
+  ],
+  "last_updated": "2026-04-18T11:46:51.953Z"
+}
