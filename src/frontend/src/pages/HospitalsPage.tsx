@@ -1,6 +1,5 @@
 import { Link } from "@tanstack/react-router";
 import { useEffect, useMemo, useState } from "react";
-import WhatsAppButton from "../components/WhatsAppButton";
 import { HOSPITALS, type Hospital } from "../data/hospitals";
 
 // ─── Constants ───────────────────────────────────────────────────────────────
@@ -43,7 +42,7 @@ function typeBadgeStyle(displayType: TypeFilter): string {
   return `${base} bg-muted text-muted-foreground border border-border`;
 }
 
-// ─── Helpers ─────────────────────────────────────────────────────────────────
+// ─── URL Helpers ─────────────────────────────────────────────────────────────
 
 function getUrlParam(key: string): string {
   return new URLSearchParams(window.location.search).get(key) ?? "";
@@ -470,8 +469,6 @@ export default function HospitalsPage() {
           </a>
         </p>
       </footer>
-
-      <WhatsAppButton />
     </div>
   );
 }
@@ -490,9 +487,6 @@ function HospitalCard({
   const extraLangCount = h.languages.length - 3;
   const visibleSpecs = h.specializations.slice(0, 3);
   const extraSpecCount = h.specializations.length - 3;
-  const waMessage = encodeURIComponent(
-    `Hi! I'm a tourist in India and need help finding care at ${h.name} in ${h.city}. Can you assist?`,
-  );
   const mapsUrl = `https://maps.google.com/?q=${encodeURIComponent(`${h.name} ${h.city}`)}`;
 
   return (
@@ -575,7 +569,7 @@ function HospitalCard({
       </div>
 
       {/* Action row */}
-      <div className="grid grid-cols-3 border-t border-border divide-x divide-border">
+      <div className="grid grid-cols-2 border-t border-border divide-x divide-border">
         <a
           href={`tel:${h.phone.replace(/[\s-]/g, "")}`}
           className="min-h-[48px] text-xs bg-primary/5 hover:bg-primary/15 flex flex-col items-center justify-center font-semibold text-primary transition-colors gap-0.5 py-2"
@@ -599,19 +593,6 @@ function HospitalCard({
             🗺️
           </span>
           <span>Directions</span>
-        </a>
-        <a
-          href={`https://wa.me/919999999999?text=${waMessage}`}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="min-h-[48px] text-xs bg-[#25D366]/10 hover:bg-[#25D366]/20 flex flex-col items-center justify-center font-semibold text-[#128c3e] transition-colors gap-0.5 py-2"
-          data-ocid={`hospitals.whatsapp_button.${index + 1}`}
-          aria-label={`WhatsApp help for ${h.name}`}
-        >
-          <span className="text-base leading-none" aria-hidden="true">
-            💬
-          </span>
-          <span>WhatsApp</span>
         </a>
       </div>
     </article>

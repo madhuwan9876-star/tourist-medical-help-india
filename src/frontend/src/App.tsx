@@ -9,7 +9,6 @@ import SampleResults from "@/components/SampleResults";
 import TestimonialsSection from "@/components/TestimonialsSection";
 import TrustSection from "@/components/TrustSection";
 import UrgencyStrip from "@/components/UrgencyStrip";
-import WhatsAppButton from "@/components/WhatsAppButton";
 import {
   Outlet,
   RouterProvider,
@@ -35,7 +34,6 @@ function HomePage() {
         <TestimonialsSection />
       </main>
       <Footer />
-      <WhatsAppButton />
     </div>
   );
 }

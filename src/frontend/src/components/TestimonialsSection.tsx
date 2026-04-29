@@ -15,7 +15,7 @@ const testimonials = [
   },
   {
     quote:
-      "The WhatsApp help was instant. The doctor spoke perfect English and was very reassuring. I knew exactly what to do and where to go.",
+      "The help was instant. The doctor spoke perfect English and was very reassuring. I knew exactly what to do and where to go.",
     name: "Priya S.",
     origin: "Bangalore Tourist",
     flag: "🇮🇳",

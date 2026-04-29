@@ -1342,9 +1342,6 @@ video {
 .grid-cols-2 {
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
-.grid-cols-3 {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-}
 .grid-cols-\[0_1fr\] {
   grid-template-columns: 0 1fr;
 }
@@ -1614,13 +1611,6 @@ video {
 }
 .border-t-transparent {
   border-top-color: transparent;
-}
-.bg-\[\#25D366\] {
-  --tw-bg-opacity: 1;
-  background-color: rgb(37 211 102 / var(--tw-bg-opacity, 1));
-}
-.bg-\[\#25D366\]\/10 {
-  background-color: rgb(37 211 102 / 0.1);
 }
 .bg-accent {
   --tw-bg-opacity: 1;
@@ -1995,14 +1985,6 @@ video {
 }
 .tracking-widest {
   letter-spacing: 0.1em;
-}
-.text-\[\#128c3e\] {
-  --tw-text-opacity: 1;
-  color: rgb(18 140 62 / var(--tw-text-opacity, 1));
-}
-.text-\[\#25D366\] {
-  --tw-text-opacity: 1;
-  color: rgb(37 211 102 / var(--tw-text-opacity, 1));
 }
 .text-accent {
   --tw-text-opacity: 1;
@@ -2638,15 +2620,6 @@ video {
   border-color: oklch(var(--primary) / 0.5);
 }
 
-.hover\:bg-\[\#128C7E\]:hover {
-  --tw-bg-opacity: 1;
-  background-color: rgb(18 140 126 / var(--tw-bg-opacity, 1));
-}
-
-.hover\:bg-\[\#25D366\]\/20:hover {
-  background-color: rgb(37 211 102 / 0.2);
-}
-
 .hover\:bg-accent:hover {
   --tw-bg-opacity: 1;
   background-color: oklch(var(--accent) / var(--tw-bg-opacity, 1));
@@ -2707,11 +2680,6 @@ video {
 
 .hover\:bg-sidebar-accent:hover {
   background-color: oklch(var(--sidebar-accent));
-}
-
-.hover\:text-\[\#128C7E\]:hover {
-  --tw-text-opacity: 1;
-  color: rgb(18 140 126 / var(--tw-text-opacity, 1));
 }
 
 .hover\:text-accent-foreground:hover {

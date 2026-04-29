@@ -10,8 +10,6 @@ import {
 import { Textarea } from "@/components/ui/textarea";
 import { useState } from "react";
 
-const WHATSAPP_BASE = "https://wa.me/919999999999";
-
 const QUICK_OPTIONS = ["Fever", "Stomach Pain", "Injury", "Allergy", "Other"];
 
 const HELP_TYPES = [
@@ -71,10 +69,6 @@ export default function HelpForm() {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     if (!validate()) return;
-    const typeLabel =
-      HELP_TYPES.find((t) => t.id === helpType)?.label ?? helpType;
-    const msg = `Hi, I need medical help in India. Location: ${location}. Problem: ${problem}. Need: ${typeLabel}. Language: ${language}. Please help!`;
-    window.open(`${WHATSAPP_BASE}?text=${encodeURIComponent(msg)}`, "_blank");
     setSubmitted(true);
     setTimeout(() => {
       setLocation("");
@@ -85,8 +79,6 @@ export default function HelpForm() {
       setSubmitted(false);
     }, 10000);
   };
-
-  const whatsappInstant = `${WHATSAPP_BASE}?text=${encodeURIComponent("Hi, I need medical help in India")}`;
 
   return (
     <section
@@ -103,8 +95,7 @@ export default function HelpForm() {
             Get Help Now
           </h2>
           <p className="text-muted-foreground text-lg">
-            Fill in details and we'll connect you with the right help instantly
-            via WhatsApp.
+            Fill in details and we'll connect you with the right help instantly.
           </p>
         </div>
 
@@ -130,11 +121,11 @@ export default function HelpForm() {
               </svg>
             </div>
             <h3 className="font-display text-2xl font-bold text-foreground mb-2">
-              ✅ Request Sent via WhatsApp!
+              ✅ Request Sent!
             </h3>
             <p className="text-foreground text-base leading-relaxed">
               We're finding the best options for you.{" "}
-              <strong>Expect a response within minutes on WhatsApp.</strong>
+              <strong>We'll get back to you shortly.</strong>
             </p>
             <p className="text-muted-foreground text-sm mt-3">
               For immediate life-threatening emergencies, call 108 for
@@ -329,15 +320,13 @@ export default function HelpForm() {
             </button>
 
             <p className="text-center text-sm text-muted-foreground">
-              Prefer chat?{" "}
+              Need immediate help?{" "}
               <a
-                href={whatsappInstant}
-                target="_blank"
-                rel="noopener noreferrer"
+                href="mailto:help@touristmedicalhelp.in"
                 className="text-primary font-semibold hover:underline"
-                data-ocid="help_form.whatsapp_inline_link"
+                data-ocid="help_form.email_inline_link"
               >
-                Contact us instantly on WhatsApp →
+                Email us directly →
               </a>
             </p>
           </form>

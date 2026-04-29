@@ -66,7 +66,7 @@ const steps = [
       </svg>
     ),
     title: "Get connected to a doctor in minutes",
-    desc: "We match you with the right doctor and send details — address, cost, and contact — via WhatsApp.",
+    desc: "We match you with the right doctor and send details — address, cost, and contact — via email or phone.",
   },
 ];
 
